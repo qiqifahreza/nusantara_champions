@@ -1,0 +1,203 @@
+{
+  "version": "1.0.0",
+  "home": {
+    "backgroundType": "image",
+    "backgroundColor1": "#1A1815",
+    "backgroundColor2": "#2F2A24",
+    "backgroundImage": "assets/mod/images/144625_Gemini_Generated_Image_wv97o7wv97o7wv97.jpeg",
+    "logoTitle": "NUSANTARA",
+    "logoSubtitle": "CHAMPIONS",
+    "logoTitleColor": "#1A1816",
+    "logoStrokeColor": "#FFFFFF",
+    "logoBannerColor": "#E04848",
+    "logoTitleSize": 64,
+    "logoImage": "assets/mod/images/144844_Gemini_Generated_Image_d2urb7d2urb7d2ur.png",
+    "playText": "Play Game",
+    "settingsText": "Pengaturan",
+    "aboutText": "Tentang",
+    "buttonPrimaryBgColor": "#7B2424",
+    "buttonPrimaryBorderColor": "#FF8A80",
+    "buttonBgColor": "#000000",
+    "buttonBorderColor": "#616161",
+    "buttonBorderWidth": 1.5,
+    "buttonBorderRadius": 10,
+    "buttonTextColor": "#FFFFFF"
+  },
+  "modeSelect": {
+    "pageTitle": "PILIH MODE PERTARUNGAN",
+    "singleTitle": "SINGLE PLAYER",
+    "singleDesc": "Pertempuran 1 vs Komputer (Mode Offline).\nCocok untuk latihan dan menguji keahlian elemen.",
+    "singleBtnText": "Mulai Latihan",
+    "singleBgColor": "#000000",
+    "singleBorderColor": "#FFB74D",
+    "singleBorderWidth": 1.8,
+    "singleBorderRadius": 14,
+    "multiTitle": "MULTIPLAYER",
+    "multiDesc": "Pertempuran 1 vs 1 Player (WiFi yang sama).\nGunakan Room Code 4 digit angka untuk terhubung.",
+    "multiBtnText": "Buat Room / Gabung Room",
+    "multiBgColor": "#000000",
+    "multiBorderColor": "#38BDF8",
+    "multiBorderWidth": 1.8,
+    "multiBorderRadius": 14
+  },
+  "elementSelect": {
+    "backgroundType": "procedural_temple",
+    "backgroundColor1": "#1A1815",
+    "backgroundColor2": "#2F2A24",
+    "backgroundImage": "",
+    "headerText": "Pilih Elemen Anda",
+    "selectBtnText": "Pilih",
+    "readyBtnText": "Siap",
+    "gridBorderColor": "#9E9E9E",
+    "p1HighlightColor": "#FF4D4D",
+    "p2HighlightColor": "#38BDF8",
+    "elements": {
+      "api": {
+        "nameId": "Api",
+        "nameEn": "Fire",
+        "primaryColor": "#FF4520",
+        "secondaryColor": "#FFAE00",
+        "customLogo": ""
+      },
+      "air": {
+        "nameId": "Air",
+        "nameEn": "Water",
+        "primaryColor": "#1E90FF",
+        "secondaryColor": "#00D4FF",
+        "customLogo": ""
+      },
+      "es": {
+        "nameId": "Es",
+        "nameEn": "Ice",
+        "primaryColor": "#5CE1E6",
+        "secondaryColor": "#E0FFFF",
+        "customLogo": ""
+      },
+      "tanah": {
+        "nameId": "Tanah",
+        "nameEn": "Earth",
+        "primaryColor": "#B87333",
+        "secondaryColor": "#6B4423",
+        "customLogo": ""
+      },
+      "tumbuhan": {
+        "nameId": "Tumbuhan",
+        "nameEn": "Nature",
+        "primaryColor": "#32CD32",
+        "secondaryColor": "#98FB98",
+        "customLogo": ""
+      },
+      "petir": {
+        "nameId": "Petir",
+        "nameEn": "Lightning",
+        "primaryColor": "#FFD700",
+        "secondaryColor": "#FFF8A6",
+        "customLogo": ""
+      },
+      "kegelapan": {
+        "nameId": "Kegelapan",
+        "nameEn": "Darkness",
+        "primaryColor": "#9B51E0",
+        "secondaryColor": "#3C1053",
+        "customLogo": ""
+      },
+      "cahaya": {
+        "nameId": "Cahaya",
+        "nameEn": "Light",
+        "primaryColor": "#FFEE93",
+        "secondaryColor": "#FFB703",
+        "customLogo": ""
+      },
+      "angin": {
+        "nameId": "Angin",
+        "nameEn": "Wind",
+        "primaryColor": "#7FFFD4",
+        "secondaryColor": "#FFFFFF",
+        "customLogo": ""
+      }
+    }
+  },
+  "stickman": {
+    "bodyColor": "#0B0B0D",
+    "boneWidth": 7.4,
+    "headRadius": 9.5,
+    "glowWidth": 12,
+    "glowBlur": 3,
+    "scaleMultiplier": 1.05,
+    "pedestalTopColor": "#2168c4",
+    "pedestalBottomColor": "#131416",
+    "auraParticleCount": 6,
+    "auraParticleSize": 3.2,
+    "auraParticleSpeed": 3.5,
+    "hitBurstCount": 25,
+    "rageAuraColor": "#ffffff"
+  },
+  "hud": {
+    "healthBarStyle": "gradient",
+    "healthBarHeight": 17,
+    "healthBarRadius": 6,
+    "healthBarBorderWidth": 1.5,
+    "healthBarBorderColor": "#FFFFFF",
+    "healthBarBgColor": "#1A2942",
+    "healthColorLow": "#B71C1C",
+    "healthColorMid": "#FFB300",
+    "healthColorHigh": "#76FF03",
+    "profileShape": "circle",
+    "profileSize": 34,
+    "profileBorderWidth": 2.2,
+    "profileBgColor": "#000000",
+    "showHpNumber": true
+  },
+  "defaultMapId": "mountain",
+  "maps": [
+    {
+      "id": "mountain",
+      "nameId": "Puncak Awan",
+      "nameEn": "Cloud Peaks",
+      "type": "procedural_mountain",
+      "skyTopColor": "#0A244D",
+      "skyBottomColor": "#A9C9DF",
+      "groundColor": "#2F3136",
+      "groundLineColor": "#9FB4C7",
+      "imagePath": ""
+    },
+    {
+      "id": "temple",
+      "nameId": "Candi Kuno",
+      "nameEn": "Ancient Temple",
+      "type": "procedural_volcano",
+      "skyTopColor": "#1A1815",
+      "skyBottomColor": "#976220",
+      "groundColor": "#1F1B17",
+      "groundLineColor": "#7D6B56",
+      "imagePath": ""
+    },
+    {
+      "id": "volcano",
+      "nameId": "Kawah Senja",
+      "nameEn": "Twilight Crater",
+      "type": "procedural_volcano",
+      "skyTopColor": "#1C0C2B",
+      "skyBottomColor": "#FFB74D",
+      "groundColor": "#1b7e39",
+      "groundLineColor": "#FF7043",
+      "imagePath": ""
+    }
+  ],
+  "effects": {
+    "effectBlendMode": "screen",
+    "effectScale": 1.0,
+    "auraEffect": "",
+    "attackEffect": "",
+    "skill2Effect": "",
+    "rageEffect": "",
+    "hitEffect": ""
+  },
+  "audio": {
+    "bgmMp3": "",
+    "hitMp3": "",
+    "dashMp3": "",
+    "skillMp3": "",
+    "rageMp3": ""
+  }
+}
