@@ -54,13 +54,32 @@ android/.gradle/
 **/flutter/ephemeral/
 ios/Pods/
 macos/Pods/
+/android/app/build/
+/ios/build/
+/macos/build/
+/windows/build/
+/linux/build/
 
 # Keystore & Release binaries
 *.jks
 *.keystore
+*.pem
+*.p12
+*.pfx
+*.key
+*.p8
+*.mobileprovision
+*.provisionprofile
+*.provisioningprofile
 android/key.properties
 *.apk
 *.aab
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
 
 # Python & Mod Studio temporary files
 __pycache__/
